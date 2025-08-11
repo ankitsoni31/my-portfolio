@@ -1,0 +1,134 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 70px;
+}
+
+.navbar img {
+    width: 74px;
+}
+
+/* .nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 60px;
+    font-size: 18px;
+} */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 60px;
+    font-size: 18px;
+    position: static;
+    right: auto;
+    transition: none;
+}
+
+.nav-menu li {
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-menu li:hover {
+    color: #ff6a00;
+    /* ya koi bhi gradient color ka main tone */
+    transform: translateY(-2px);
+}
+
+.nav-connect {
+    padding: 10px 20px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #ff0080 0%, #ff6a00 100%);
+    font-size: 19px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.nav-connect:hover {
+    transform: scale(1.05);
+}
+
+.navbar .menu_open {
+    width: 33px;
+}
+
+.navbar .menu_close {
+    width: 30px;
+}
+
+.nav-mob-close {
+    display: none;
+}
+
+.nav-mob-open {
+    display: none;
+}
+
+@media (max-width:600px) {
+    .navbar {
+        max-width: 100%;
+        box-sizing: border-box;
+        /* min-width: 100vw; */
+        margin: 20px 25px;
+    }
+
+    .navbar .logo {
+        margin-top: 10px;
+    }
+
+    .nav-connect {
+        display: none;
+    }
+
+    .nav-mob-open {
+        display: block;
+        position: fixed;
+        right: 30px;
+    }
+
+    .nav-mob-close {
+        display: block;
+        position: relative;
+        top: 30px;
+        left: 250px;
+        width: 30px;
+    }
+
+    .nav-menu {
+        position: fixed;
+        flex-direction: column;
+        align-items: start;
+        top: 0px;
+        gap: 30px;
+        background-color: #1F0016;
+        width: 300px;
+        height: 100%;
+        z-index: 2;
+        transition: right 0.5s;
+        right: -300px;
+    }
+
+    .nav-menu li {
+        font-size: 22px;
+        padding-left: 100px;
+        flex-direction: row;
+        gap: 20px;
+    }
+}                    .hero {
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    flex-direction: column;
+    gap: 30px;
+}
+
+.hero img {
+    margin-top: 40px;
+    width: 200px;
+    border-radius: 50%;
+
+}
